@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+spotify_top_1000_tracks.csv
